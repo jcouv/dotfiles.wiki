@@ -12,6 +12,28 @@
 - Edit.CompleteWord  --> Ctrl+Space  
 - Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
 - Increase/decrease selection indent (visual mode, then < or >).
+- OtherContextMenus.SmartTag.*
+- Team.Git.CompareWithPrevious
+- Team.Git.CompareWithUnmodified
+- Team.Git.OpenBrowser
+- Team.Git.OpenCommandPrompt
+- Team.Git.OpenFileExplorer
+- Team.Git.ViewCommitDetails
+- Team.Git.ViewHistory
+- Tools.CustomizeKeyboard
+Tools.Options
+Tools.Zoom
+Tools.ZoomIn
+Tools.ZoomOut
+Quick actions
+Usings
+Find all references
+View.FullScreen Bindings:(Global::Shift+Alt+Enter,)
+View.NavigateBackward Bindings:(Global::Ctrl+-,)
+View.NavigateForward Bindings:(Global::Ctrl+Shift+-,)
+Window.KeepTabOpen Bindings:(Global::Ctrl+Alt+Home,)
+Window.NextTab Bindings:(Global::Ctrl+Alt+PgDn,)
+tab groups (in Window.*)
 
 # Start/stop debugging and running
 - Debug.Start  
@@ -44,9 +66,8 @@
 - Debug.Threads --> <Leader>wt
 - Debug.Autos  --> <Leader>wa
 - Debug.Breakpoints  --> <Leader>wp
-- bookmarks window --> <Leader>wb
+- View.BookmarkWindow --> <Leader>wb
 - Window.AutoHideAll --> <Leader>wh
-
 
 # Bookmarks
 - Edit.EnableBookmark
