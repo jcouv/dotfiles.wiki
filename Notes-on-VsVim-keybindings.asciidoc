@@ -1,16 +1,17 @@
 
-Debug.QuickWatch
-Debug.ReturnToCallSite
-Edit.QuickFindSymbol
-Edit.CommentSelection
-Edit.UncommentSelection
-Edit.CompleteWord Bindings:(Text Editor::Ctrl+Space)
-Edit.IncreaseLineIndent
+Debug.QuickWatch  
+Debug.ReturnToCallSite  
+Edit.QuickFindSymbol  
+Edit.CommentSelection  (Ctrl+E, C)  
+Edit.UncommentSelection  (Ctrl+E, U)  
+Edit.CompleteWord Bindings (Ctrl+Space)  
+// Edit.IncreaseLineIndent  
+Increase/decrease selection indent (visual mode, then < or >).
 
 # Start/stop debugging and running
-Debug.Start 
-Debug.StartWithoutDebugging
-Debug.StopDebugging 
+Debug.Start  
+Debug.StartWithoutDebugging  
+Debug.StopDebugging   
 
 # While debugging
 Debug.StepInto  --> Alt-L
