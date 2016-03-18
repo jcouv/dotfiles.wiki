@@ -2,10 +2,10 @@
 - Debug.QuickWatch  
 - Debug.ReturnToCallSite  
 - Edit.QuickFindSymbol  
-- Edit.CommentSelection  (Ctrl+E, C)  
-- Edit.UncommentSelection  (Ctrl+E, U)  
-- Edit.CompleteWord Bindings (Ctrl+Space)  
-- // Edit.IncreaseLineIndent  
+- Edit.CommentSelection  --> Ctrl+E, C  
+- Edit.UncommentSelection  --> Ctrl+E, U  
+- Edit.CompleteWord  --> Ctrl+Space  
+- Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
 - Increase/decrease selection indent (visual mode, then < or >).
 
 # Start/stop debugging and running
@@ -16,20 +16,23 @@
 # While debugging
 - Debug.StepInto  --> Alt-L
 - Debug.StepOut --> Alt-K
-- Debug.RunToCursor
-- Debug.SetNextStatement
-- Debug.ToggleBreakpoint (F9)
-- Debug.EnableBreakpoint
+- Debug.RunToCursor  --> Alt-R
+- Debug.SetNextStatement  --> Alt-S
+- Debug.ToggleBreakpoint (F9) --> <Leader>bt
+- Debug.EnableBreakpoint --> <Leader>bs 
 - Debug.AddWatch
 
 # Windows
-- Debug.Output
-- Debug.Immediate 
-- Debug.Locals
-- Debug.Modules
-- Debug.Threads
-- Debug.Autos
-- Debug.Breakpoints
+- Debug.Output --> <Leader>wo
+- Debug.Immediate  --> <Leader>wi
+- Debug.Locals  --> <Leader>wl
+- Debug.Modules  --> <Leader>wm
+- Debug.Threads --> <Leader>wt
+- Debug.Autos  --> <Leader>wa
+- Debug.Breakpoints  --> <Leader>wp
+- bookmarks window --> <Leader>wb
+- Window.AutoHideAll --> <Leader>wh
+
 
 # Bookmarks
 - Edit.EnableBookmark
