@@ -1,4 +1,9 @@
+[Full list](https://github.com/aburok/mysettings/blob/master/VisualStudio/vscommands.txt)
 
+
+- File.CopyFullPath
+- File.DiffLocalItem
+- open the options menu
 - Debug.QuickWatch  
 - Debug.ReturnToCallSite  
 - Edit.QuickFindSymbol  
@@ -22,6 +27,7 @@
 - Debug.StepInto  --> Alt-L
 - Debug.StepOut --> Alt-K
 - Debug.RunToCursor  --> Alt-R
+- EditorContextMenus.CodeWindow.RuntoCursor
 - Debug.SetNextStatement  --> Alt-S
 - Debug.ToggleBreakpoint (F9) --> <Leader>bt
 - Debug.EnableBreakpoint --> <Leader>bs 
@@ -59,7 +65,11 @@
 - Edit.GoToDefinition
 - Edit.NavigateTo Bindings:(Global::Ctrl+,,)
 - ComparePrevious
-
+- Diff.NextDifference Bindings:(Difference Viewer::F8,)
+- Diff.PreviousDifference Bindings:(Difference Viewer::Shift+F8,)
+- Edit.PeekDefinition
+- Edit.QuickFindSymbol
+- Edit.QuickInfo
 
 # Outlining
 - Edit.StartAutomaticOutlining
