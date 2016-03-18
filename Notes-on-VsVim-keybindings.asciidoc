@@ -12,6 +12,11 @@
 - Debug.Start  
 - Debug.StartWithoutDebugging  
 - Debug.StopDebugging   
+- Build
+- Debug.DetachAll --> maybe later
+- DebuggerContextMenus.ProcessesWindow.ContinueProcess
+- DebuggerContextMenus.ProcessesWindow.DetachProcess
+- DebuggerContextMenus.ProcessesWindow.TerminateProcess
 
 # While debugging
 - Debug.StepInto  --> Alt-L
@@ -21,6 +26,9 @@
 - Debug.ToggleBreakpoint (F9) --> <Leader>bt
 - Debug.EnableBreakpoint --> <Leader>bs 
 - Debug.AddWatch
+- move up and down the call stack
+- DebuggerContextMenus.CallStackWindow.SwitchToFrame
+- DebuggerContextMenus.CallStackWindow.UnwindToThisFrame
 
 # Windows
 - Debug.Output --> <Leader>wo
@@ -43,9 +51,15 @@
 - Edit.ToggleBookmark
 
 # Navigation
+- next/previous tab
+- Window.PreviousTab
+- Scroll down --> Space?
+- Window.PinTab
 - Edit.PreviousMethod
 - Edit.GoToDefinition
 - Edit.NavigateTo Bindings:(Global::Ctrl+,,)
+- ComparePrevious
+
 
 # Outlining
 - Edit.StartAutomaticOutlining
