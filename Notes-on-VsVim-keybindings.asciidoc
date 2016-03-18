@@ -1,67 +1,67 @@
 
-Debug.QuickWatch  
-Debug.ReturnToCallSite  
-Edit.QuickFindSymbol  
-Edit.CommentSelection  (Ctrl+E, C)  
-Edit.UncommentSelection  (Ctrl+E, U)  
-Edit.CompleteWord Bindings (Ctrl+Space)  
-// Edit.IncreaseLineIndent  
-Increase/decrease selection indent (visual mode, then < or >).
+- Debug.QuickWatch  
+- Debug.ReturnToCallSite  
+- Edit.QuickFindSymbol  
+- Edit.CommentSelection  (Ctrl+E, C)  
+- Edit.UncommentSelection  (Ctrl+E, U)  
+- Edit.CompleteWord Bindings (Ctrl+Space)  
+- // Edit.IncreaseLineIndent  
+- Increase/decrease selection indent (visual mode, then < or >).
 
 # Start/stop debugging and running
-Debug.Start  
-Debug.StartWithoutDebugging  
-Debug.StopDebugging   
+- Debug.Start  
+- Debug.StartWithoutDebugging  
+- Debug.StopDebugging   
 
 # While debugging
-Debug.StepInto  --> Alt-L
-Debug.StepOut --> Alt-K
-Debug.RunToCursor
-Debug.SetNextStatement
-Debug.ToggleBreakpoint (F9)
-Debug.EnableBreakpoint
-Debug.AddWatch
+- Debug.StepInto  --> Alt-L
+- Debug.StepOut --> Alt-K
+- Debug.RunToCursor
+- Debug.SetNextStatement
+- Debug.ToggleBreakpoint (F9)
+- Debug.EnableBreakpoint
+- Debug.AddWatch
 
 # Windows
-Debug.Output
-Debug.Immediate 
-Debug.Locals
-Debug.Modules
-Debug.Threads
-Debug.Autos
-Debug.Breakpoints
+- Debug.Output
+- Debug.Immediate 
+- Debug.Locals
+- Debug.Modules
+- Debug.Threads
+- Debug.Autos
+- Debug.Breakpoints
 
 # Bookmarks
-Edit.EnableBookmark
-Edit.NextBookmark
-Edit.NextBookmarkInDocument
-Edit.PreviousBookmark
-Edit.PreviousBookmarkInDocument
-Edit.ToggleBookmark
+- Edit.EnableBookmark
+- Edit.NextBookmark
+- Edit.NextBookmarkInDocument
+- Edit.PreviousBookmark
+- Edit.PreviousBookmarkInDocument
+- Edit.ToggleBookmark
 
 # Navigation
-Edit.PreviousMethod
-Edit.GoToDefinition
-Edit.NavigateTo Bindings:(Global::Ctrl+,,)
+- Edit.PreviousMethod
+- Edit.GoToDefinition
+- Edit.NavigateTo Bindings:(Global::Ctrl+,,)
 
 # Outlining
-Edit.StartAutomaticOutlining
-Edit.StopHidingCurrent
-Edit.StopOutlining
-Edit.StopOutliningTag
-Edit.ToggleAllOutlining
-Edit.UndoClose
-Edit.CollapseAllincurrentblock
-Edit.CollapseAllOutlining
-Edit.CollapseBlockcurrentblock
-Edit.CollapseCurrentRegion
-Edit.CollapseTag
-Edit.CollapsetoDefinitions
-Edit.ExpandAllOutlining
+- Edit.StartAutomaticOutlining
+- Edit.StopHidingCurrent
+- Edit.StopOutlining
+- Edit.StopOutliningTag
+- Edit.ToggleAllOutlining
+- Edit.UndoClose
+- Edit.CollapseAllincurrentblock
+- Edit.CollapseAllOutlining
+- Edit.CollapseBlockcurrentblock
+- Edit.CollapseCurrentRegion
+- Edit.CollapseTag
+- Edit.CollapsetoDefinitions
+- Edit.ExpandAllOutlining
 
-Edit.GenerateConstructor
-Edit.GenerateEnumMember
-Edit.GenerateField
-Edit.GenerateMethod
-Edit.GenerateNewType
-Edit.GenerateProperty
+- Edit.GenerateConstructor
+- Edit.GenerateEnumMember
+- Edit.GenerateField
+- Edit.GenerateMethod
+- Edit.GenerateNewType
+- Edit.GenerateProperty
