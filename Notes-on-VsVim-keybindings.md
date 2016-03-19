@@ -27,17 +27,17 @@
 - [ ] Debug.ReturnToCallSite  
 
 # Start/stop debugging and running
-- TestDriven Debug -> <Leader>td (test debugging)
-- TestDriven Run --> <Leader>tc (test continue)
-- TestDriven RepeatLastRun --> <Leader>ta (test again) and <Leader>tt
-- Debug.StopDebugging   --> <Leader>SS (stop) and <Leader>TT (stop test)
-- Debug.Start  --> <Leader>sd (start debugging)
-- Debug.StartWithoutDebugging  --> <Leader>sc (start continue)
-- Build  --> Ctrl-Shift-B
-- Debug.DetachAll --> maybe later
-- DebuggerContextMenus.ProcessesWindow.ContinueProcess
-- DebuggerContextMenus.ProcessesWindow.DetachProcess
-- DebuggerContextMenus.ProcessesWindow.TerminateProcess  
+- [x] TestDriven Debug -> <Leader>td (test debugging)
+- [x] TestDriven Run --> <Leader>tc (test continue)
+- [x] TestDriven RepeatLastRun --> <Leader>ta (test again) and <Leader>tt
+- [ ] Debug.StopDebugging   --> <Leader>SS (stop) and <Leader>TT (stop test)
+- [x] Debug.Start  --> <Leader>sd (start debugging)
+- [x] Debug.StartWithoutDebugging  --> <Leader>sc (start continue)
+- [ ] Build  --> Ctrl-Shift-B
+- [ ] Debug.DetachAll --> maybe later
+- [ ] DebuggerContextMenus.ProcessesWindow.ContinueProcess
+- [ ] DebuggerContextMenus.ProcessesWindow.DetachProcess
+- [ ] DebuggerContextMenus.ProcessesWindow.TerminateProcess  
 
 # While debugging (could this be moved to the left hand?)
 - Debug.StepInto  --> Alt-L
