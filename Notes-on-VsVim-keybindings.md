@@ -51,15 +51,15 @@
 - DebuggerContextMenus.CallStackWindow.UnwindToThisFrame
 
 # Windows
-- Debug.Output --> <Leader>wo
-- Debug.Immediate  --> <Leader>wi
-- Debug.Locals  --> <Leader>wl
-- Debug.Modules  --> <Leader>wm
-- Debug.Threads --> <Leader>wt
-- Debug.Autos  --> <Leader>wa
-- Debug.Breakpoints  --> <Leader>wp (points)
-- View.BookmarkWindow --> <Leader>wb
-- Window.AutoHideAll --> <Leader>wh
+- [x] Debug.Output --> <Leader>wo
+- [x] Debug.Immediate  --> <Leader>wi
+- [x] Debug.Locals  --> <Leader>wl
+- [x] Debug.Modules  --> <Leader>wm
+- [x] Debug.Threads --> <Leader>wt
+- [x] Debug.Autos  --> <Leader>wa
+- [x] Debug.Breakpoints  --> <Leader>wp (points)
+- [x] View.BookmarkWindow --> <Leader>wb
+- [x] Window.AutoHideAll --> <Leader>wh
 
 # Bookmarks and breakpoints
 - Edit.EnableBookmark
