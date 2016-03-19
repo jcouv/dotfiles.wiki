@@ -36,16 +36,19 @@ Window.NextTab Bindings:(Global::Ctrl+Alt+PgDn,)
 tab groups (in Window.*)
 
 # Start/stop debugging and running
-- Debug.Start  
-- Debug.StartWithoutDebugging  
-- Debug.StopDebugging   
-- Build
+- Debug.Start  --> <Leader>sd (start debugging)
+- Debug.StartWithoutDebugging  --> <Leader>sc (start continue)
+- Debug.StopDebugging   --> <Leader>SS (stop) and <Leader>TT (stop test)
+- Build  --> Ctrl-Shift-B
 - Debug.DetachAll --> maybe later
 - DebuggerContextMenus.ProcessesWindow.ContinueProcess
 - DebuggerContextMenus.ProcessesWindow.DetachProcess
-- DebuggerContextMenus.ProcessesWindow.TerminateProcess
+- DebuggerContextMenus.ProcessesWindow.TerminateProcess  
+- TestDriven Debug -> <Leader>td (test debugging)
+- TestDriven Run --> <Leader>tc (test this test)
+- TestDriven RepeatLastRun --> <Leader>ta (test again)
 
-# While debugging
+# While debugging (could this be moved to the left hand?)
 - Debug.StepInto  --> Alt-L
 - Debug.StepOut --> Alt-K
 - Debug.RunToCursor  --> Alt-R
