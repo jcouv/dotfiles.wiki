@@ -54,7 +54,7 @@
 - [x] Debug.Breakpoints  --> &lt;Leader>wp (points)
 - [x] View.BookmarkWindow --> &lt;Leader>wb
 - [x] Window.AutoHideAll --> &lt;Leader>wh
-- [x] View.FullScreen Bindings:(Global::Shift+Alt+Enter,)
+- [x] View.FullScreen --> &lt;Leader>wf (Shift+Alt+Enter,)
 
 # Bookmarks and breakpoints
 - Edit.EnableBookmark
