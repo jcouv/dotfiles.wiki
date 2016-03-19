@@ -2,7 +2,7 @@
 
 - [ ] Team.Git.CompareWithPrevious
 - [ ] Team.Git.CompareWithUnmodified
-- [ ] Team.Git.OpenBrowser
+- [ ] Team.Git.OpenBrowser 
 - [ ] Team.Git.OpenCommandPrompt
 - [ ] Team.Git.OpenFileExplorer
 - [ ] Team.Git.ViewCommitDetails
@@ -55,6 +55,7 @@
 - [x] View.BookmarkWindow --> &lt;Leader>wb
 - [x] Window.AutoHideAll --> &lt;Leader>wh
 - [x] View.FullScreen --> &lt;Leader>wf (Shift+Alt+Enter,)
+- [x] Team.Git.GoToGitChanges --> &lt;Leader>wg 
 
 # Bookmarks and breakpoints
 - Edit.EnableBookmark
@@ -90,22 +91,22 @@
 - Window.NextTab Bindings:(Global::Ctrl+Alt+PgDn,)
 
 # Outlining
-- Edit.StartAutomaticOutlining
-- Edit.StopHidingCurrent
+- [ ] Edit.CollapsetoDefinitions => co (close outlines)
+- [ ] Edit.ExpandAllOutlining => oo (open outlines)
+- [ ] Edit.ToggleOutliningExpansion (toggle one method or block marked with +) => to (toggle outline)
+- [ ] Edit.UndoClose
+
+- Edit.StartAutomaticOutlining (dunno)
+- Edit.StopHidingCurrent (dunno)
 - Edit.StopOutlining
-- Edit.StopOutliningTag
 - Edit.ToggleAllOutlining
-- Edit.UndoClose
-- Edit.CollapseAllincurrentblock
+- Edit.CollapseAllincurrentblock (dunno)
 - Edit.CollapseAllOutlining
-- Edit.CollapseBlockcurrentblock
-- Edit.CollapseCurrentRegion
-- Edit.CollapseTag
-- Edit.CollapsetoDefinitions
-- Edit.ExpandAllOutlining
+- Edit.CollapseBlockcurrentblock (dunno)
+- Edit.CollapseCurrentRegion (dunno)
 
 # Code manipulation
-- [ ] Edit.CommentSelection  --> Ctrl+E, C  
+- [ ] Edit.CommentSelection  --> Ctrl+E, C (does Vim have an existing keybinding?)  
 - [ ] Edit.UncommentSelection  --> Ctrl+E, U  
 - [x] Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
 - [x] Increase/decrease selection indent (visual mode, then < or >).
