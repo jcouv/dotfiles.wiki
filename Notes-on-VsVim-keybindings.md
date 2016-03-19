@@ -1,11 +1,5 @@
 [Full list](https://github.com/aburok/mysettings/blob/master/VisualStudio/vscommands.txt)
 
-- [ ] Edit.QuickFindSymbol  
-- [ ] Edit.CommentSelection  --> Ctrl+E, C  
-- [ ] Edit.UncommentSelection  --> Ctrl+E, U  
-- [ ] Edit.CompleteWord  --> Ctrl+Space  
-- [x] Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
-- [x] Increase/decrease selection indent (visual mode, then < or >).
 - [ ] Team.Git.CompareWithPrevious
 - [ ] Team.Git.CompareWithUnmodified
 - [ ] Team.Git.OpenBrowser
@@ -60,6 +54,7 @@
 - [x] Debug.Breakpoints  --> &lt;Leader>wp (points)
 - [x] View.BookmarkWindow --> &lt;Leader>wb
 - [x] Window.AutoHideAll --> &lt;Leader>wh
+- [x] View.FullScreen Bindings:(Global::Shift+Alt+Enter,)
 
 # Bookmarks and breakpoints
 - Edit.EnableBookmark
@@ -72,22 +67,23 @@
 - Debug.EnableBreakpoint --> <Leader>bs 
 
 # Navigation
-- next/previous tab
-- Window.PreviousTab
-- Scroll down --> Space?
-- Window.PinTab
-- Edit.PreviousMethod
-- Edit.GoToDefinition
+- [ ] Scroll down --> Space?
+- [ ] Window.PreviousTab --> &lt;Leader>pt 
+- [ ] Window.NextTab --> &lt;Leader>nt 
+- [ ] Window.PinTab --> &lt;Leader>kt (keep tab)
+- [ ] Edit.PreviousMethod --> &lt;Leader>pm
+- [ ] Edit.NextMethod --> &lt;Leader>nm
+- [ ] Edit.GoToDefinition --> &lt;Leader>gd
+- [ ] Find all references --> gr
+- [ ] Edit.CompleteWord  --> Ctrl+Space  
 - [ ] Edit.NavigateTo Bindings:(Global::Ctrl+,,)
 - ComparePrevious
 - Diff.NextDifference Bindings:(Difference Viewer::F8,)
 - Diff.PreviousDifference Bindings:(Difference Viewer::Shift+F8,)
-- Edit.PeekDefinition
-- Edit.QuickFindSymbol
-- Edit.QuickInfo
+- Edit.PeekDefinition --> &lt;Leader>sd (show definition)
+- Edit.QuickFindSymbol --> &lt;Leader>ss (show symbol)
+- Edit.QuickInfo --> &lt;Leader>si (show info)
 - Usings
-- Find all references
-- View.FullScreen Bindings:(Global::Shift+Alt+Enter,)
 - View.NavigateBackward Bindings:(Global::Ctrl+-,)
 - View.NavigateForward Bindings:(Global::Ctrl+Shift+-,)
 - Window.KeepTabOpen Bindings:(Global::Ctrl+Alt+Home,)
@@ -108,7 +104,12 @@
 - Edit.CollapsetoDefinitions
 - Edit.ExpandAllOutlining
 
-# Code generation
+# Code manipulation
+- [ ] Edit.CommentSelection  --> Ctrl+E, C  
+- [ ] Edit.UncommentSelection  --> Ctrl+E, U  
+- [x] Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
+- [x] Increase/decrease selection indent (visual mode, then < or >).
+
 - Edit.GenerateConstructor
 - Edit.GenerateEnumMember
 - Edit.GenerateField
