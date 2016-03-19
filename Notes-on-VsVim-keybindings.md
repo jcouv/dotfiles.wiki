@@ -1,30 +1,30 @@
 [Full list](https://github.com/aburok/mysettings/blob/master/VisualStudio/vscommands.txt)
 
-- Edit.QuickFindSymbol  
-- Edit.CommentSelection  --> Ctrl+E, C  
-- Edit.UncommentSelection  --> Ctrl+E, U  
-- Edit.CompleteWord  --> Ctrl+Space  
-- Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
-- Increase/decrease selection indent (visual mode, then < or >).
-- Team.Git.CompareWithPrevious
-- Team.Git.CompareWithUnmodified
-- Team.Git.OpenBrowser
-- Team.Git.OpenCommandPrompt
-- Team.Git.OpenFileExplorer
-- Team.Git.ViewCommitDetails
-- Team.Git.ViewHistory
-- Tools.CustomizeKeyboard
-- Tools.Options
-- Tools.Zoom
-- Tools.ZoomIn
-- Tools.ZoomOut
-- Quick actions (Ctrl+.)
-- tab groups (in Window.*)
-- File.CopyFullPath
-- File.DiffLocalItem
-- open the options menu
-- Debug.QuickWatch  
-- Debug.ReturnToCallSite  
+- [ ] Edit.QuickFindSymbol  
+- [ ] Edit.CommentSelection  --> Ctrl+E, C  
+- [ ] Edit.UncommentSelection  --> Ctrl+E, U  
+- [ ] Edit.CompleteWord  --> Ctrl+Space  
+- [x] Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
+- [x] Increase/decrease selection indent (visual mode, then < or >).
+- [ ] Team.Git.CompareWithPrevious
+- [ ] Team.Git.CompareWithUnmodified
+- [ ] Team.Git.OpenBrowser
+- [ ] Team.Git.OpenCommandPrompt
+- [ ] Team.Git.OpenFileExplorer
+- [ ] Team.Git.ViewCommitDetails
+- [ ] Team.Git.ViewHistory
+- [ ] Tools.CustomizeKeyboard
+- [ ] Tools.Options
+- [ ] Tools.Zoom
+- [ ] Tools.ZoomIn
+- [ ] Tools.ZoomOut
+- [x] Quick actions (Ctrl+.)
+- [ ] tab groups (in Window.*)
+- [ ] File.CopyFullPath
+- [ ] File.DiffLocalItem
+- [ ] open the options menu
+- [ ] Debug.QuickWatch  
+- [ ] Debug.ReturnToCallSite  
 
 # Start/stop debugging and running
 - TestDriven Debug -> <Leader>td (test debugging)
@@ -78,7 +78,7 @@
 - Window.PinTab
 - Edit.PreviousMethod
 - Edit.GoToDefinition
-- Edit.NavigateTo Bindings:(Global::Ctrl+,,)
+- [ ] Edit.NavigateTo Bindings:(Global::Ctrl+,,)
 - ComparePrevious
 - Diff.NextDifference Bindings:(Difference Viewer::F8,)
 - Diff.PreviousDifference Bindings:(Difference Viewer::Shift+F8,)
