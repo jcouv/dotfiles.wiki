@@ -1,18 +1,11 @@
 [Full list](https://github.com/aburok/mysettings/blob/master/VisualStudio/vscommands.txt)
 
-
-- File.CopyFullPath
-- File.DiffLocalItem
-- open the options menu
-- Debug.QuickWatch  
-- Debug.ReturnToCallSite  
 - Edit.QuickFindSymbol  
 - Edit.CommentSelection  --> Ctrl+E, C  
 - Edit.UncommentSelection  --> Ctrl+E, U  
 - Edit.CompleteWord  --> Ctrl+Space  
 - Edit.IncreaseLineIndent (already handled by VsVim with < and >) 
 - Increase/decrease selection indent (visual mode, then < or >).
-- OtherContextMenus.SmartTag.*
 - Team.Git.CompareWithPrevious
 - Team.Git.CompareWithUnmodified
 - Team.Git.OpenBrowser
@@ -21,32 +14,30 @@
 - Team.Git.ViewCommitDetails
 - Team.Git.ViewHistory
 - Tools.CustomizeKeyboard
-Tools.Options
-Tools.Zoom
-Tools.ZoomIn
-Tools.ZoomOut
-Quick actions
-Usings
-Find all references
-View.FullScreen Bindings:(Global::Shift+Alt+Enter,)
-View.NavigateBackward Bindings:(Global::Ctrl+-,)
-View.NavigateForward Bindings:(Global::Ctrl+Shift+-,)
-Window.KeepTabOpen Bindings:(Global::Ctrl+Alt+Home,)
-Window.NextTab Bindings:(Global::Ctrl+Alt+PgDn,)
-tab groups (in Window.*)
+- Tools.Options
+- Tools.Zoom
+- Tools.ZoomIn
+- Tools.ZoomOut
+- Quick actions (Ctrl+.)
+- tab groups (in Window.*)
+- File.CopyFullPath
+- File.DiffLocalItem
+- open the options menu
+- Debug.QuickWatch  
+- Debug.ReturnToCallSite  
 
 # Start/stop debugging and running
+- TestDriven Debug -> <Leader>td (test debugging)
+- TestDriven Run --> <Leader>tc (test continue)
+- TestDriven RepeatLastRun --> <Leader>ta (test again) and <Leader>tt
+- Debug.StopDebugging   --> <Leader>SS (stop) and <Leader>TT (stop test)
 - Debug.Start  --> <Leader>sd (start debugging)
 - Debug.StartWithoutDebugging  --> <Leader>sc (start continue)
-- Debug.StopDebugging   --> <Leader>SS (stop) and <Leader>TT (stop test)
 - Build  --> Ctrl-Shift-B
 - Debug.DetachAll --> maybe later
 - DebuggerContextMenus.ProcessesWindow.ContinueProcess
 - DebuggerContextMenus.ProcessesWindow.DetachProcess
 - DebuggerContextMenus.ProcessesWindow.TerminateProcess  
-- TestDriven Debug -> <Leader>td (test debugging)
-- TestDriven Run --> <Leader>tc (test this test)
-- TestDriven RepeatLastRun --> <Leader>ta (test again)
 
 # While debugging (could this be moved to the left hand?)
 - Debug.StepInto  --> Alt-L
@@ -54,8 +45,6 @@ tab groups (in Window.*)
 - Debug.RunToCursor  --> Alt-R
 - EditorContextMenus.CodeWindow.RuntoCursor
 - Debug.SetNextStatement  --> Alt-S
-- Debug.ToggleBreakpoint (F9) --> <Leader>bt
-- Debug.EnableBreakpoint --> <Leader>bs 
 - Debug.AddWatch
 - move up and down the call stack
 - DebuggerContextMenus.CallStackWindow.SwitchToFrame
@@ -68,17 +57,19 @@ tab groups (in Window.*)
 - Debug.Modules  --> <Leader>wm
 - Debug.Threads --> <Leader>wt
 - Debug.Autos  --> <Leader>wa
-- Debug.Breakpoints  --> <Leader>wp
+- Debug.Breakpoints  --> <Leader>wp (points)
 - View.BookmarkWindow --> <Leader>wb
 - Window.AutoHideAll --> <Leader>wh
 
-# Bookmarks
+# Bookmarks and breakpoints
 - Edit.EnableBookmark
 - Edit.NextBookmark
 - Edit.NextBookmarkInDocument
 - Edit.PreviousBookmark
 - Edit.PreviousBookmarkInDocument
 - Edit.ToggleBookmark
+- Debug.ToggleBreakpoint (F9) --> <Leader>bt
+- Debug.EnableBreakpoint --> <Leader>bs 
 
 # Navigation
 - next/previous tab
@@ -94,6 +85,13 @@ tab groups (in Window.*)
 - Edit.PeekDefinition
 - Edit.QuickFindSymbol
 - Edit.QuickInfo
+- Usings
+- Find all references
+- View.FullScreen Bindings:(Global::Shift+Alt+Enter,)
+- View.NavigateBackward Bindings:(Global::Ctrl+-,)
+- View.NavigateForward Bindings:(Global::Ctrl+Shift+-,)
+- Window.KeepTabOpen Bindings:(Global::Ctrl+Alt+Home,)
+- Window.NextTab Bindings:(Global::Ctrl+Alt+PgDn,)
 
 # Outlining
 - Edit.StartAutomaticOutlining
@@ -110,9 +108,11 @@ tab groups (in Window.*)
 - Edit.CollapsetoDefinitions
 - Edit.ExpandAllOutlining
 
+# Code generation
 - Edit.GenerateConstructor
 - Edit.GenerateEnumMember
 - Edit.GenerateField
 - Edit.GenerateMethod
 - Edit.GenerateNewType
 - Edit.GenerateProperty
+- OtherContextMenus.SmartTag.*
